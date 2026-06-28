@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+README_sec.md
+secrets/
+*.pem
+*.key
+
+.cache/
+coverage.out
+bin/
+tmp/
